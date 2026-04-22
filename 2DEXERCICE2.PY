@@ -1,5 +1,4 @@
 class Rectangle:
-    # 🔹 atributos de classe
     Nrect = 0
     MaxSurface = 0
 
